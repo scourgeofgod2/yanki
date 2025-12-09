@@ -1,0 +1,25 @@
+# Bağımlılıklar (GitHub'a yüklenmez, indiren 'npm install' der)
+node_modules/
+
+# Next.js derleme çıktıları (Çok yer kaplar, gereksizdir)
+.next/
+out/
+build/
+
+# Ortam Değişkenleri (GÜVENLİK İÇİN ÇOK ÖNEMLİ)
+# Veritabanı şifrelerin vb. burada olduğu için gizli kalmalı
+.env
+.env.local
+.env.*
+
+# TypeScript önbellek dosyası
+tsconfig.tsbuildinfo
+
+# Hata logları
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
